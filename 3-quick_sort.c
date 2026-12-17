@@ -13,7 +13,7 @@ static void swap_elements(int *array, size_t size, size_t a, size_t b)
 {
 	int temp;
 
-	if (a == b)
+	if (a == b || array[a] == array[b])
 		return;
 
 	temp = array[a];
